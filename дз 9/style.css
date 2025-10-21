@@ -1,0 +1,176 @@
+*, html, body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.menu li{
+    float: left;
+    background-color: antiquewhite;
+}
+
+.clear{
+    clear: both;
+}
+.menu-link1, .menu-link2, .menu-link3, .menu-link4{
+    padding-right: 50px;
+    padding-top: 10px;
+    padding-left: 50px;
+    padding-bottom: 10px;
+    display: block;
+    color: rgb(112, 84, 48);
+    font-size: 24px;
+    text-decoration: none;
+    font-family: 'Comic Sans MS', sans-serif;
+    border-right: 1px solid rgb(150, 101, 9);
+    position: relative;
+    border-bottom: 1px solid rgb(150, 101, 9);
+}
+
+.menu li:last-child .menu-link1{
+    border-right: none;
+}
+.menu-link1{
+    border-bottom: none;
+}
+.menu-link2{
+    border-right: none;
+}
+.menu li:last-child .menu-link2{
+    border-bottom: none;
+}
+.menu-link3{
+    border-left: 1px solid rgb(150, 101, 9);
+}
+.menu li:last-child .menu-link3{
+    border-bottom: none;
+}
+.menu-link4{
+    border-left: 1px solid rgb(150, 101, 9);
+}
+.menu li:last-child .menu-link4{
+    border-bottom: none;
+}
+
+
+.menu-inner1 {
+    display: none;
+    position: absolute;
+}
+.menu-inner1 li{
+    float: none;
+}
+
+.menu li:hover .menu-inner1{
+    display: block;
+}
+
+.menu-link1:hover, .menu-link2:hover, .menu-link3:hover, .menu-link4:hover{
+    background-color: rgb(112, 84, 48);
+    color: antiquewhite;
+}
+
+.cat::before {
+  content: "";
+  width: 30px;
+  height: 30px;
+  background: url(./image/cat.png) no-repeat center/contain;
+  position: absolute;
+  left: 15px;
+}
+.dog::before {
+  content: "";
+  width: 30px;
+  height: 30px;
+  background: url(./image/dog.png) no-repeat center/contain;
+  position: absolute;
+  left: 15px;
+}
+.hamster::before {
+  content: "";
+  width: 30px;
+  height: 30px;
+  background: url(./image/hamster.png) no-repeat center/contain;
+  position: absolute;
+  left: 15px;
+}
+.bird::before {
+  content: "";
+  width: 30px;
+  height: 30px;
+  background: url(./image/bird.png) no-repeat center/contain;
+  position: absolute;
+  left: 15px;
+}
+.arrow::after {
+  content: "\2193";
+  position: absolute;
+  right: 20px;
+  top: 8px;
+}
+
+
+.menu-inner2 {
+    display: none;
+    position: absolute;
+}
+.menu-inner2 li{
+    float: none;
+}
+.menu-inner2 {
+    border: 0;
+    left: 100%;
+    top: 0;
+}
+.menu li li:hover .menu-inner2{
+    display: block;
+}
+
+.menu-inner3 {
+    display: none;
+    position: absolute;
+}
+.menu-inner3 li{
+    float: none;
+}
+.menu-inner3 {
+    border: 0;
+    right: 100%;
+    top: 50%;
+}
+.menu li li:hover .menu-inner3{
+    display: block;
+}
+
+.menu-inner4 {
+    display: none;
+    position: absolute;
+}
+.menu-inner4 li{
+    float: none;
+}
+.menu-inner4 {
+    border: 0;
+    right: 100%;
+    top: 56%;
+}
+.menu li li li:hover .menu-inner4{
+    display: block;
+}
+
+.menu-inner5 {
+    display: none;
+    position: absolute;
+}
+.menu-inner5 li{
+    float: none;
+}
+.menu-inner5 {
+    border: 0;
+    left: 100%;
+    top: 66%;
+}
+.menu li li li:hover .menu-inner5{
+    display: block;
+}
+
